@@ -1,0 +1,14 @@
+# This directory holds per-service credential files.
+# *.env      — real secrets, NEVER committed (git-ignored)
+# *.env.example — safe templates, committed to version control
+#
+# To set up:
+#   cp aws.env.example      aws.env       && vi aws.env
+#   cp app.env.example      app.env       && vi app.env
+#   cp database.env.example database.env  && vi database.env
+#   cp redis.env.example    redis.env     && vi redis.env
+#   cp system.env.example   system.env    && vi system.env
+
+# Ignore real env files, keep examples
+*.env
+!*.env.example

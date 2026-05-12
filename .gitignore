@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+*.swp
+
+# Frontend
+cathlab-frontend/node_modules/
+cathlab-frontend/dist/
+cathlab-frontend/.env
+
+# Backend
+cathlab-backend/.env.d/aws.env
+cathlab-backend/.env.d/app.env
+cathlab-backend/.env.d/database.env
+cathlab-backend/.env.d/redis.env
+cathlab-backend/.env.d/system.env
+cathlab-backend/log/
+cathlab-backend/tmp/
+cathlab-backend/storage/
+cathlab-backend/coverage/

@@ -1,0 +1,51 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "CathlabS3BucketAccess",
+      "Effect": "Allow",
+      "Action": [
+        "s3:ListBucket",
+        "s3:ListBucketMultipartUploads"
+      ],
+      "Resource": [
+        "arn:aws:s3:::cathlab-videos-dev",
+        "arn:aws:s3:::cathlab-videos-staging",
+        "arn:aws:s3:::cathlab-videos-prod"
+      ]
+    },
+    {
+      "Sid": "CathlabS3ObjectAccess",
+      "Effect": "Allow",
+      "Action": [
+        "s3:PutObject",
+        "s3:GetObject",
+        "s3:DeleteObject",
+        "s3:HeadObject",
+        "s3:CreateMultipartUpload",
+        "s3:UploadPart",
+        "s3:CompleteMultipartUpload",
+        "s3:AbortMultipartUpload",
+        "s3:ListMultipartUploadParts"
+      ],
+      "Resource": [
+        "arn:aws:s3:::cathlab-videos-dev/*",
+        "arn:aws:s3:::cathlab-videos-staging/*",
+        "arn:aws:s3:::cathlab-videos-prod/*"
+      ]
+    },
+    {
+      "Sid": "CathlabSNSPublish",
+      "Effect": "Allow",
+      "Action": [
+        "sns:Publish"
+      ],
+      "Resource": "*",
+      "Condition": {
+        "StringEquals": {
+          "sns:Type": "Transactional"
+        }
+      }
+    }
+  ]
+}

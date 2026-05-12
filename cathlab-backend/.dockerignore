@@ -1,0 +1,11 @@
+.git
+.gitignore
+README.md
+log/*
+tmp/*
+!tmp/.keep
+storage/*
+!storage/.keep
+node_modules
+.env.local
+.env.*.local

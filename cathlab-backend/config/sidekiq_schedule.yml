@@ -1,0 +1,6 @@
+# Sidekiq scheduled jobs
+cleanup_expired_mp4:
+  cron: '0 2 * * *'  # Run daily at 2 AM
+  class: CleanupExpiredMp4Job
+  queue: low_priority
+  description: 'Clean up expired MP4 files from S3'
